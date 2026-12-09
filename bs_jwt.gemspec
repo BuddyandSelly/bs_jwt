@@ -38,7 +38,7 @@ Gem::Specification.new do |spec|
   spec.add_development_dependency 'rspec', '~> 3.13'
   spec.add_development_dependency 'rubocop', '~> 1.90'
   spec.add_development_dependency 'simplecov', '~> 1.1'
-  spec.add_development_dependency 'webmock', '~> 3.26'
+  spec.add_development_dependency 'webmock', '~> 4.4'
 
   spec.add_dependency 'activesupport', '>= 7.0'
   spec.add_dependency 'faraday', '>= 2.0'
